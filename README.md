@@ -4,6 +4,14 @@ A fourteen-day, three-shift workforce planner with availability, auto-fill, drag
 
 **Live demo:** https://ayo-2010.github.io/rota/
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Fourteen-day board covering morning, evening and night shifts
